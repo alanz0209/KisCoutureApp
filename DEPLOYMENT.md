@@ -52,7 +52,7 @@ git push -u origin main
 5. Configuration du build :
    - **Base directory** : `frontend`
    - **Build command** : `npm run build`
-   - **Publish directory** : `frontend/dist`
+   - **Publish directory** : `dist`
 6. Cliquer "Deploy site"
 
 **C. Personnaliser le domaine :**
@@ -84,6 +84,8 @@ npm run build
 
 ## 🌐 **Option 2 : Vercel (Frontend + Backend)**
 
+> **Note**: La configuration `vercel.json` a été mise à jour pour inclure le routing SPA et l'optimisation des assets.
+
 ### ✅ Avantages :
 - Gratuit
 - Supporte le backend Python
@@ -114,6 +116,8 @@ npm run build
 ---
 
 ## 🔥 **Option 3 : Render (Frontend + Backend)**
+
+> **Note**: La configuration `render.yaml` a été mise à jour pour inclure les headers de cache et l'optimisation des assets.
 
 ### ✅ Avantages :
 - Gratuit (avec limitations)
